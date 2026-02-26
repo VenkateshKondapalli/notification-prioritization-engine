@@ -1,0 +1,33 @@
+{
+  "_comment": "Edit this file and call POST /admin/reload-rules to apply changes without redeployment.",
+
+  "priority_scores": {
+    "critical": 80,
+    "high": 50,
+    "medium": 30,
+    "low": 10
+  },
+
+  "channel_scores": {
+    "sms": 10,
+    "push": 5,
+    "email": 0,
+    "in-app": 0
+  },
+
+  "event_type_boosts": {
+    "security_alert": 30,
+    "payment_failed": 25,
+    "otp": 30,
+    "message": 10,
+    "reminder": 5,
+    "system_event": 15,
+    "update": 0,
+    "promotion": -20
+  },
+
+  "thresholds": {
+    "now": 75,
+    "later": 40
+  }
+}
